@@ -18,6 +18,7 @@ It is designed to help marketing executives, campaign managers, and business dec
 ### 02. The Analytics Framework
 The dashboard follows four analytical layers, moving from overall business performance to specific marketing optimization opportunities.
 **Layer 1: Executive Performance & Revenue Intelligence**
+
 ![Marketing-Performance-Revenue-Analytics](Marketing-Analytics/Images/1_Executive_Overview.jpg)
 
 #### Business Question: Is marketing spending translating into profitable growth?
@@ -44,6 +45,7 @@ Paid Search generates the highest channel revenue at approximately $3.5M, while 
 The overall ROAS of 5.54 provides an indication of the revenue generated relative to advertising expenditure.
 
 **Layer 2: Channel Intelligence & Marketing Efficiency**
+
 ![Marketing-Performance-Revenue-Analytics](Marketing-Analytics/Images/2_Channel.jpg)
 
 #### Business Question: Which marketing channels deliver the best return on investment?
@@ -73,6 +75,7 @@ Rather than evaluating channels solely by revenue, the analysis compares their e
 These findings demonstrate why marketing budget allocation should consider both revenue contribution and investment efficiency.
 
 **Layer 3: Conversion Intelligence & Campaign Effectiveness**
+
 ![Marketing-Performance-Revenue-Analytics](Marketing-Analytics/Images/3_Funnel.jpg)
 
 #### Business Question: Where do potential customers drop off, and which campaigns convert most effectively?
@@ -107,9 +110,10 @@ It also compares campaign performance to identify initiatives generating stronge
 These findings help identify campaigns that combine stronger financial returns with better lead conversion outcomes.
 
 **Layer 4: Audience Intelligence & Geographic Performance**
+
 ![Marketing-Performance-Revenue-Analytics](Marketing-Analytics/Images/4_Audience.jpg)
 
-### Business Question: Who are the most valuable customers, and which markets generate the strongest revenue?
+#### Business Question: Who are the most valuable customers, and which markets generate the strongest revenue?
 This layer examines customer behaviour across demographic segments and geographical regions, helping businesses understand where their revenue originates and which audiences deserve greater marketing attention.
 
 **Performance Indicators:**
