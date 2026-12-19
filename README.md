@@ -17,6 +17,7 @@ It is designed to help marketing executives, campaign managers, and business dec
 
 ### 02. The Analytics Framework
 The dashboard follows four analytical layers, moving from overall business performance to specific marketing optimization opportunities.
+
 **Layer 1: Executive Performance & Revenue Intelligence**
 
 ![Marketing-Performance-Revenue-Analytics](Marketing-Analytics/Images/1_Executive_Overview.jpg)
